@@ -70,14 +70,14 @@ Je kunt de installer altijd opnieuw draaien. Er ontstaat dan geen tweede kopie: 
 ### Een bestaand bestand transcriberen
 
 1. Start **Transcriberen** via het Startmenu of het bureaublad.
-2. Klik **Bestanden toevoegen** en kies een of meer opnames. De app onthoudt de laatst gebruikte map.
+2. Klik **Bestanden toevoegen** en kies een of meer opnames, of sleep bestanden (of een map) vanuit Verkenner naar het venster. De app onthoudt de laatst gebruikte map.
 3. Controleer de **Outputmap** (standaard `Documenten\Transcriberen`). Bij één bestand kun je ook de **Outputnaam** aanpassen.
 4. Kies een **Whisper-model**:
    - `turbo` (aanbevolen): snel én nauwkeurig
    - `small`: het snelst, iets minder nauwkeurig
    - `medium`: nauwkeurig, maar het traagst
 5. Klik **Start transcriptie**. Je ziet de voortgang in procenten en kunt met **Annuleren** stoppen.
-6. Bekijk het resultaat met **Open transcriptie** of **Open outputmap**.
+6. Bekijk het resultaat met **Open transcriptie** of **Open outputmap**. Selecteer een bestand in de lijst om juist die transcriptie te openen, ook als je die eerder hebt gemaakt.
 
 Het verwerken duurt ongeveer even lang als het gesprek zelf, en op oudere pc's langer. De eerste keer dat je een model gebruikt, wordt het eenmalig gedownload.
 

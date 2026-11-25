@@ -32,6 +32,7 @@ Transcriberen gebruikt onder meer:
 - OpenAI Whisper (MIT-licentie)
 - PyTorch (BSD-licentie)
 - SoundCard (BSD-licentie)
+- tkinterdnd2 en tkdnd (MIT- en BSD-achtige licentie)
 
 De installer kan daarnaast Python, ffmpeg, Ollama en OBS Studio installeren. Op die programma's en op AI-modellen (zoals Gemma) zijn hun eigen licenties en gebruiksvoorwaarden van toepassing.
 
