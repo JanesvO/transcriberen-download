@@ -3,7 +3,7 @@
 Windows-programma dat gesprekken (bijvoorbeeld opnames uit 3CX) **lokaal op je eigen pc** omzet naar tekst en daar een korte samenvatting van maakt. Er gaat niets naar internet of een betaalde dienst: de spraakherkenning ([OpenAI Whisper](https://github.com/openai/whisper)) draait volledig op je eigen computer.
 
 - **Opnemen** van microfoon en systeemgeluid (bijvoorbeeld een Teams-gesprek), direct vanuit de app
-- **Transcriberen** van `.wav`, `.mp3`, `.m4a`, `.mp4` en meer, ook meerdere bestanden achter elkaar
+- **Transcriberen** van `.wav`, `.mp3`, `.m4a`, `.mp4`, `.mkv` en meer, ook meerdere bestanden achter elkaar
 - **Tijdstempels** in de transcriptie, zodat je een fragment snel terugvindt in de opname
 - **Verslag** maken: lokaal met AI via Ollama, of met je eigen ChatGPT- of Claude-abonnement
 - Eigen lijst met **vaktermen**, zodat die beter herkend worden
