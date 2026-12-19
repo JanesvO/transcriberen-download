@@ -8,6 +8,7 @@ Windows-programma dat gesprekken (bijvoorbeeld opnames uit 3CX) **lokaal op je e
 - **Verslag** maken: lokaal met AI via Ollama, of met je eigen ChatGPT- of Claude-abonnement
 - Eigen lijst met **vaktermen**, zodat die beter herkend worden
 - Voortgang in procenten en een knop om te **annuleren**
+- **Video**: TeamViewer-opnames (`.tvs`) en andere video's omzetten naar MP4, en een apart opgenomen telefoongesprek onder een video zetten
 
 Gemaakt door **[JvO ICT](https://jvoict.nl/)**. Probeer Transcriberen 14 dagen gratis; daarna heb je een [licentie](#proefversie-en-licentie) nodig.
 
@@ -109,6 +110,49 @@ Let op: bij deze manier gaat de transcriptie naar OpenAI of Anthropic.
 
 Lokale AI vraagt veel van je pc: reken op minimaal 16 GB werkgeheugen en een paar minuten per verslag. Heb je al grotere modellen in Ollama staan, dan kun je die kiezen onder **AI-model (Ollama)**.
 
+### Video omzetten en geluid toevoegen
+
+Op het tabblad **Video** staan drie functies. De nieuwe MP4 komt steeds naast het originele bestand te staan. Met **Map van laatste video openen** vind je hem terug.
+
+**TeamViewer-opname (.tvs) omzetten naar MP4**
+
+Een `.tvs`-bestand kan alleen TeamViewer zelf omzetten. Daarom moet TeamViewer op de pc staan. Transcriberen heeft een eigen encoder voor TeamViewer, **Transcriberen MP4 (snel)**. Die maakt meteen een compacte MP4, zonder het tussenbestand van honderden GB dat TeamViewer zelf zou maken. De encoder wordt bij het eerste omzetten vanzelf geinstalleerd, alleen voor jouw Windows-account en zonder beheerrechten.
+
+1. Kies bij **Opname** het `.tvs`-bestand en klik **Omzetten naar MP4**.
+2. De TeamViewer-speler opent. Laat muis en toetsenbord ongeveer 10 seconden met rust. De app klikt zelf op **Converteren** en vult het venster in.
+3. Daarna zie je de voortgang in de app. Een opname van een uur duurt ongeveer 20 minuten. Na afloop sluit de speler en staat er een MP4 naast de opname.
+
+Lukt de klik op Converteren niet, bijvoorbeeld na een update van TeamViewer, dan vraagt de app je om er zelf op te klikken. Je vindt de knop rechts van de afspeelknoppen; hij heeft een pijl naar beneden. Daarna gaat alles weer vanzelf.
+
+Zorg dat het scherm niet vergrendeld is tot het omzetten begonnen is. Werk je via Extern bureaublad, minimaliseer dat venster dan niet in die eerste seconden.
+
+**Zelf omzetten in TeamViewer**
+
+1. Open in TeamViewer **Extra > Opgenomen sessie afspelen of converteren** en kies de opname.
+2. Klik in de speler op **Converteren**, de knop met de pijl naar beneden rechts van de afspeelknoppen.
+3. Kies bij **Codec** voor **Transcriberen MP4 (snel)**, laat **Inclusief audio** aan en klik **Converteren**.
+4. Naast de AVI verschijnt een bestand dat eindigt op `.beeld.mp4`. Daarin staat het beeld; het geluid zit in de AVI. Zet ze samen met **Geluid onder een video zetten**: kies de `.beeld.mp4` als video, de AVI als geluid, verschuiving 0 en **Vervangen**.
+
+Zie je **Transcriberen MP4 (snel)** niet in de lijst, sluit TeamViewer dan helemaal af en start het opnieuw. Helpt dat niet, kies dan **Hulpmiddelen > Encoder voor TeamViewer opnieuw installeren**.
+
+**Video omzetten naar MP4** en verwijder de AVI.
+
+**Video omzetten naar MP4**
+
+Kies een video (bijvoorbeeld `.mkv`, `.avi`, `.mov` of `.wmv`) en klik **Omzetten naar MP4**. Een MP4 speelt af op elke pc en telefoon.
+
+**Geluid onder een video zetten**
+
+Handig als je een telefoongesprek apart hebt opgenomen naast een schermopname.
+
+1. Kies de **Video** en het **Geluid**, bijvoorbeeld een `.wav` of `.mp3` uit je telefooncentrale.
+2. Vul bij **Geluid begint op** in na hoeveel tijd vanaf het begin van de video het gesprek begint. Dat mag in seconden (`90`) of in minuten:seconden (`1:30`). Begon de geluidsopname eerder dan de video? Vul dan een negatief getal in. Dan wordt het begin van het geluid overgeslagen.
+3. Kies **Mengen** (je hoort beide) of **Vervangen** (alleen het telefoongesprek) en klik **Samenvoegen**.
+
+Je kunt de nieuwe video daarna ook transcriberen op het tabblad Transcriberen.
+
+> Schermopnames bevatten vaak persoonsgegevens. Deel ze alleen met wie ze mag zien, bij voorkeur via een deellink (bijvoorbeeld OneDrive) in plaats van als e-mailbijlage.
+
 ### Vaktermen toevoegen
 
 Kies **Hulpmiddelen > Vaktermen bewerken**. Er opent een tekstbestand. Zet daar één term per regel in (productnamen, afkortingen, klantnamen) en sla het op. Bij de volgende transcriptie gebruikt Whisper deze termen om ze beter te herkennen.
@@ -119,6 +163,7 @@ Kies **Hulpmiddelen > Vaktermen bewerken**. Er opent een tekstbestand. Zet daar 
 |---|---|
 | Hulpmiddelen > Windows Geluidsrecorder openen | Opent de standaard recorder van Windows (of de Microsoft Store als die ontbreekt) |
 | Hulpmiddelen > OBS Studio openen / installeren | Opent OBS, of installeert het als het nog niet op de pc staat |
+| Hulpmiddelen > Encoder voor TeamViewer opnieuw installeren | Zet de encoder Transcriberen MP4 (snel) opnieuw klaar voor TeamViewer (zie Video) |
 | Help > Bijwerken naar nieuwste versie | Downloadt en installeert de nieuwste versie; instellingen blijven bewaard |
 | Help > Handleiding | Opent deze pagina |
 
@@ -191,6 +236,10 @@ Je opent zo'n map door de locatie in de adresbalk van de Verkenner te plakken.
 | "Opnemen mislukt" | Controleer of er een microfoon is aangesloten en of Windows de app toegang geeft tot de microfoon (Instellingen > Privacy en beveiliging > Microfoon). |
 | Opname bevat de andere kant van het gesprek niet | Vink **Ook systeemgeluid opnemen** aan. Het geluid moet via het standaard afspeelapparaat van Windows lopen. |
 | "De licentiecode is ongeldig" | Kopieer de code opnieuw uit de e-mail, van `TRB1-` tot en met het laatste teken. Spaties en regeleinden maken niet uit. |
+| "De knop Converteren kon niet automatisch worden aangeklikt" | Klik in de TeamViewer-speler zelf op de knop met de pijl naar beneden. De app gaat daarna vanzelf verder. |
+| TeamViewer toont **Transcriberen MP4 (snel)** niet | Sluit TeamViewer helemaal af (rechtsklik op het pictogram bij de klok > TeamViewer afsluiten) en start het opnieuw. Helpt dat niet, kies dan **Hulpmiddelen > Encoder voor TeamViewer opnieuw installeren**. |
+| "De encoder heeft geen beeld gemaakt" | Kijk in `%APPDATA%\Transcriberen\encoder.log` en `encoder.log.ffmpeg`. Meestal is ffmpeg niet gevonden: draai de installer opnieuw. |
+| "Er is te weinig schijfruimte" | Zet de opname op een schijf met meer vrije ruimte en kies hem daar. |
 | "Verslag niet gemaakt" | Controleer of Ollama draait en of het gekozen AI-model is gedownload (Hulpmiddelen > AI-model downloaden). De transcriptie zelf is wel bewaard. |
 
 ### Extra opties voor de installer
